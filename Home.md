@@ -33,10 +33,10 @@ The sample data is almost whole read-only, except for the Contacts, they have a 
 ## Issues
 
 We are open to evaluate any posted issue on the project folder to improve the example. You can access to the issue section here : 
+[Issue Tracker](https://github.com/hellgate75/angular2-base-components/issues)
 
 
-
-## Author
+## Abaout the Author
 
 My name's Fabrizio Torelli, and I play the role of Platform Lead in a great company in Dublin. I am passionate of clouding solutions and compact application distribution, this application is related to a personal study case on this technology.
 
