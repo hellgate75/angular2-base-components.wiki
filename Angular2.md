@@ -38,7 +38,7 @@ We are open to evaluate any posted issue on the project folder to improve the ex
 [Issue Tracker](https://github.com/hellgate75/angular2-base-components/issues)
 
 
-## Abaout the Author
+## About the Author
 
 My name's Fabrizio Torelli, and I play the role of Platform Lead in a great company in Dublin. I am passionate of clouding solutions and compact application distribution, this application is related to a personal study case on this technology.
 
