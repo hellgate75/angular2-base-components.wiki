@@ -1,4 +1,4 @@
-#Angular2 Simple Router Navigation App wiKi
+#Angular2 Simple Router Navigation App wiki
 
 ## Code name : angular2-base-components
 
