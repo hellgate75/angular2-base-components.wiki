@@ -21,6 +21,7 @@ In the package we have different features you can execute by the `npm run-script
 >  1. development: `json-server-dev`
 >  2. production: `json-server-prod`
 >  3. e2e test: `json-server-test`
+
 * `start` to start concurrenty the development json server and the jit built application
 * `prod` to start concurrenty the production json server and the jit built application
 * other test and utility commands
