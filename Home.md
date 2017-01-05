@@ -17,9 +17,9 @@ In the package we have different features you can execute by the `npm run-script
 * `build` : the build process for the development environment, loading the dev configuration for the Json server access, the meta data, and so on ...
 * `build-prod` :the build process for the production environment, loading the dev configuration for the Json server access, the meta data, and so on ... 
 * the Json Server execution commands for the environments :
-> 1. development: `json-server-dev`
-> 2. production: `json-server-prod`
-> 3. e2e test: `json-server-test`
+>  1. development: `json-server-dev`
+>  2. production: `json-server-prod`
+>  3. e2e test: `json-server-test`
 * `start` to start concurrenty the development json server and the jit built application
 * `prod` to start concurrenty the production json server and the jit built application
 * other test and utility commands
